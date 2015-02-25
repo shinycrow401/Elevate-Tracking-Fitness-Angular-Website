@@ -2,7 +2,7 @@ var CyclingExtendedActivityDataModifier = AbstractExtendedActivityDataModifier.e
 
     return {
 
-        content: 'Cycle content',
+        
 
         init: function(analysisData, appResources, userSettings, athleteId, athleteIdAuthorOfActivity) {
 
@@ -13,9 +13,12 @@ var CyclingExtendedActivityDataModifier = AbstractExtendedActivityDataModifier.e
 
         modify: function() {
 
-            this.content += " ahhhhh";
+            // Super call
+            base.modify.call(this);
 
-        },
+            // TODO this.content += mySpecificView.render();
+
+        }
 
         /*
         handleVariousData_: function() {
